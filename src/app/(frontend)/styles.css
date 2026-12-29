@@ -1,4 +1,29 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap");
 @import "tailwindcss";
+
+@theme {
+  --font-sans: "Manrope", Arial, sans-serif;
+  --font-display: "Space Grotesk", Arial, sans-serif;
+  --color-ink: #0b1628;
+  --color-night: #091525;
+  --color-steel: #45546a;
+  --color-electric: #1455e9;
+  --color-signal: #ffda53;
+  --color-frost: #f2f5fa;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { font-family: var(--font-sans); }
+  :where(a, button, input, select, textarea, summary):focus-visible {
+    outline: 2px solid #397bff;
+    outline-offset: 3px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { transition-duration: 0.01ms !important; }
+  }
+}
 
 .figma-custom-code-fragment {
   display: contents;
