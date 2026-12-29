@@ -1,1 +1,10 @@
-{}
+{
+  "description": "Connects Kempton Park customers with professional electrical installation services, making it easy to call, WhatsApp, explore service areas, and request a quote.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
